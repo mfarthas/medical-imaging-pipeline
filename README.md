@@ -6,8 +6,7 @@ A reproducible end-to-end pipeline for parsing, preprocessing, and classifying c
 
 Cardiovascular disease is the leading cause of death worldwide. Automated analysis of cardiac CT scans
 can accelerate diagnosis by flagging anomalous slices for radiologist review, reducing manual workload
-and improving throughput. This project demonstrates a clean, interpretable pipeline from raw DICOM
-files to a trained anomaly classifier — the kind of foundation that underlies production medical imaging software.
+and improving throughput.
 
 ## Setup
 
